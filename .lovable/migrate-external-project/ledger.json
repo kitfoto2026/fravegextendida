@@ -44,10 +44,10 @@
     },
     {
       "capability": "uploaded_file_bytes",
-      "source": "506 Lovable CDN asset pointers, three bundled banner images, and five uploaded image archives",
+      "source": "506 Lovable CDN asset pointers, three bundled banner images, and six uploaded image archives",
       "outcome": "preserve",
       "status": "pending",
-      "next_action": "Three banners, 56 publicly recoverable images, and 161 uploaded images were transferred; 220 images now load. Upload the remaining 286 original image files or provide an accessible source asset export."
+      "next_action": "Three banners, 56 publicly recoverable images, and 175 uploaded images were transferred; 234 images now load. Upload the remaining 272 original image files or provide an accessible source asset export."
     },
     {
       "capability": "catalog_content",
@@ -124,7 +124,7 @@
       "source": "Existing Vitest suite and production routes",
       "outcome": "verify",
       "status": "verified",
-      "next_action": "Latest build is clean, 38 tests passed, browser routes and admin flows passed, 161 restored images passed browser and byte-for-byte checks, and temporary newsletter CRUD was verified and removed."
+      "next_action": "Latest build is clean, 38 tests passed, browser routes and admin flows passed, 175 uploaded images passed browser and byte-for-byte checks, and temporary newsletter CRUD was verified and removed."
     }
   ]
 }
