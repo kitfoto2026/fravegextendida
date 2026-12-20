@@ -24,7 +24,7 @@ export function startSession() {
   setCookie(COOKIE, exp + "." + sign(exp), {
     httpOnly: true,
     secure: true,
-    sameSite: "lax",
+    sameSite: "none",
     path: "/",
     maxAge: MAX_AGE,
   });

@@ -1,7 +1,8 @@
 # Migration tasks
 
-- [ ] Recreate the store schema in Lovable Cloud.
-- [ ] Verify the storefront, catalog, admin safeguards, webhook, tests, and production build.
+- [x] Recreate the store schema in Lovable Cloud.
+- [x] Verify the build, 38 tests, storefront routes, admin session, newsletter CRUD, and webhook safeguard.
+- [ ] Restore the remaining 447 image files — waiting for the original images or an accessible source asset export.
 - [ ] Import existing prices, checkout links, subscriptions, settings, and tracked orders — waiting for CSV or JSON exports.
-- [ ] Verify admin access and live AppMax/advertising integrations — waiting for the required user credentials and consent settings.
+- [ ] Verify live AppMax and advertising integrations — waiting for provider credentials, account IDs, and order-linked consent settings.
 - [ ] Publish and update the AppMax webhook URL — waiting for the user's go-live decision.

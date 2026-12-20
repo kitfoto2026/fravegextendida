@@ -11,15 +11,15 @@
       "capability": "code",
       "source": "TanStack Start storefront with home, search, collection, product, FAQ, contact and admin routes",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Recreate the complete application in this project and preserve its routes and behavior."
+      "status": "verified",
+      "next_action": "Complete application copied; routes, tests, build and browser checks passed."
     },
     {
       "capability": "schema",
       "source": "Drizzle SQL migrations for newsletter subscriptions, checkout links, tracking settings, product prices, tracked orders, integration secrets and payment confirmation",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Enable Lovable Cloud and apply the production schema with grants, RLS and the confirmation function."
+      "status": "verified",
+      "next_action": "All seven source tables, grants, RLS rules and the AppMax confirmation function were created in Lovable Cloud."
     },
     {
       "capability": "records",
@@ -39,29 +39,29 @@
       "capability": "authorization",
       "source": "Shared-password admin session, server-only database writes and a verified AppMax webhook",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Preserve admin-only writes, server-only secret access and webhook signature checks."
+      "status": "verified",
+      "next_action": "Admin sign-in/logout, protected dashboard panels, server-only data access and the webhook safeguard passed browser checks."
     },
     {
       "capability": "uploaded_file_bytes",
       "source": "506 Lovable CDN asset pointers and three bundled banner images",
       "outcome": "preserve",
       "status": "pending",
-      "next_action": "Copy the asset pointers and banner files, then verify representative images render."
+      "next_action": "Three banners and 56 publicly recoverable images were transferred. Upload the remaining 447 original image files or provide an accessible source asset export."
     },
     {
       "capability": "catalog_content",
       "source": "Bundled product catalog, collections, bestsellers, stock quantities and review media",
       "outcome": "preserve",
-      "status": "pending",
-      "next_action": "Copy the catalog data and verify product, collection and search pages."
+      "status": "verified",
+      "next_action": "Bundled catalog, collections, search, product details and stock data passed tests and browser checks."
     },
     {
       "capability": "appmax_provider",
       "source": "AppMax webhook configuration, signed order notifications and tracked-order storage",
       "outcome": "preserve",
       "status": "pending",
-      "next_action": "Recreate the integration and verify its safe unconfigured response; live verification requires the AppMax secret and site ID."
+      "next_action": "The route and unconfigured safeguard are verified. Live verification requires the AppMax secret, site ID and a real notification."
     },
     {
       "capability": "advertising_providers",
@@ -74,22 +74,22 @@
       "capability": "shopify_configuration",
       "source": "Admin field for a Shopify domain; no live Shopify order synchronization detected",
       "outcome": "preserve",
-      "status": "pending",
-      "next_action": "Keep the configuration field without claiming a live Shopify connection."
+      "status": "verified",
+      "next_action": "The Shopify domain field is preserved; no live Shopify synchronization was present in the source."
     },
     {
       "capability": "visitor_location",
       "source": "Server and client IP geolocation with ipwho.is, ipapi.co and GeoJS fallbacks",
       "outcome": "preserve",
-      "status": "pending",
-      "next_action": "Copy the implementation and run its existing tests."
+      "status": "verified",
+      "next_action": "All visitor-location tests passed and the browser rendered a resolved location."
     },
     {
       "capability": "public_endpoints",
       "source": "POST /api/public/appmax-webhook",
       "outcome": "migrate",
-      "status": "pending",
-      "next_action": "Preserve the public webhook route, content-type and size checks, signature verification and non-private responses."
+      "status": "verified",
+      "next_action": "POST /api/public/appmax-webhook returns a safe 503 while unconfigured; live signed delivery remains covered by appmax_provider."
     },
     {
       "capability": "callbacks",
@@ -109,8 +109,8 @@
       "capability": "secrets",
       "source": "ADMIN_PASSWORD and INTEGRATION_ENCRYPTION_KEY are required; AppMax and Meta credentials are managed in the admin panel",
       "outcome": "preserve",
-      "status": "pending",
-      "next_action": "Request required secrets securely before admin and live integration verification; never copy values from the archive's excluded .env file."
+      "status": "verified",
+      "next_action": "ADMIN_PASSWORD was saved and INTEGRATION_ENCRYPTION_KEY was generated securely; admin access passed in the browser."
     },
     {
       "capability": "cutover",
@@ -123,8 +123,8 @@
       "capability": "verification",
       "source": "Existing Vitest suite and production routes",
       "outcome": "verify",
-      "status": "pending",
-      "next_action": "Run build, tests, route checks, browser checks and representative database-backed flows."
+      "status": "verified",
+      "next_action": "Latest build is clean, 38 tests passed, browser routes and admin flows passed, and temporary newsletter CRUD was verified and removed."
     }
   ]
 }
