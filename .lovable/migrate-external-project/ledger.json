@@ -1,0 +1,130 @@
+{
+  "source": {
+    "type": "code-archive",
+    "name": "fravgablacfriday-main_1.zip",
+    "root": "fravgablacfriday-main",
+    "stack": "TanStack Start, React 19, TypeScript, Tailwind CSS, Supabase/Postgres",
+    "live_url": "https://fravgablacfriday.lovable.app"
+  },
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "TanStack Start storefront with home, search, collection, product, FAQ, contact and admin routes",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Recreate the complete application in this project and preserve its routes and behavior."
+    },
+    {
+      "capability": "schema",
+      "source": "Drizzle SQL migrations for newsletter subscriptions, checkout links, tracking settings, product prices, tracked orders, integration secrets and payment confirmation",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Enable Lovable Cloud and apply the production schema with grants, RLS and the confirmation function."
+    },
+    {
+      "capability": "records",
+      "source": "No application record export is attached",
+      "outcome": "import",
+      "status": "pending",
+      "next_action": "After preview, request CSV or JSON exports of existing application tables from the source Lovable Cloud database."
+    },
+    {
+      "capability": "auth_identities",
+      "source": "No customer account system detected; administration uses a shared password and signed cookie",
+      "outcome": "not_required",
+      "status": "verified",
+      "next_action": "No customer identities need migration."
+    },
+    {
+      "capability": "authorization",
+      "source": "Shared-password admin session, server-only database writes and a verified AppMax webhook",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Preserve admin-only writes, server-only secret access and webhook signature checks."
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "506 Lovable CDN asset pointers and three bundled banner images",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Copy the asset pointers and banner files, then verify representative images render."
+    },
+    {
+      "capability": "catalog_content",
+      "source": "Bundled product catalog, collections, bestsellers, stock quantities and review media",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Copy the catalog data and verify product, collection and search pages."
+    },
+    {
+      "capability": "appmax_provider",
+      "source": "AppMax webhook configuration, signed order notifications and tracked-order storage",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Recreate the integration and verify its safe unconfigured response; live verification requires the AppMax secret and site ID."
+    },
+    {
+      "capability": "advertising_providers",
+      "source": "Meta Pixel, Google tag configuration and tracked conversion states; live purchase forwarding is intentionally blocked pending consent and connections",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Preserve the controls and safeguards; live verification requires the user's account IDs, credentials and order-linked consent."
+    },
+    {
+      "capability": "shopify_configuration",
+      "source": "Admin field for a Shopify domain; no live Shopify order synchronization detected",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Keep the configuration field without claiming a live Shopify connection."
+    },
+    {
+      "capability": "visitor_location",
+      "source": "Server and client IP geolocation with ipwho.is, ipapi.co and GeoJS fallbacks",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Copy the implementation and run its existing tests."
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "POST /api/public/appmax-webhook",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Preserve the public webhook route, content-type and size checks, signature verification and non-private responses."
+    },
+    {
+      "capability": "callbacks",
+      "source": "No OAuth or authentication callbacks detected",
+      "outcome": "not_required",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "schedules",
+      "source": "No cron jobs or scheduled routes detected",
+      "outcome": "not_required",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "secrets",
+      "source": "ADMIN_PASSWORD and INTEGRATION_ENCRYPTION_KEY are required; AppMax and Meta credentials are managed in the admin panel",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Request required secrets securely before admin and live integration verification; never copy values from the archive's excluded .env file."
+    },
+    {
+      "capability": "cutover",
+      "source": "Existing live store and AppMax webhook configuration",
+      "outcome": "pending_user_action",
+      "status": "pending",
+      "next_action": "Publish only when requested and update the AppMax webhook URL to the published app when going live."
+    },
+    {
+      "capability": "verification",
+      "source": "Existing Vitest suite and production routes",
+      "outcome": "verify",
+      "status": "pending",
+      "next_action": "Run build, tests, route checks, browser checks and representative database-backed flows."
+    }
+  ]
+}

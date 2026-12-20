@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797796385248,
+      "tag": "0000_migrate_fravega_store_schema",
+      "breakpoints": true
+    }
+  ]
+}
